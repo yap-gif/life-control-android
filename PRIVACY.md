@@ -1,6 +1,6 @@
-# Privacy notice — Life Control v0.2.0 Interactive Demo
+# Privacy notice — Life Control v0.2.0–v0.2.1 Interactive Demo
 
-This notice applies only to Life Control v0.2.0 Interactive Demo. It does not apply to the separate Integrated workspace or the earlier v0.1.2 version.
+This notice applies only to Life Control v0.2.0 and v0.2.1 Interactive Demo, including the v0.2.0 Preview label shown in the demo. It does not apply to the separate Integrated workspace or the earlier v0.1.2 version.
 
 ## Data and scope
 The demo starts with fictional tasks, income and expenses, learning sessions, journal entries and goals. Temporary records and simulated analysis/plan data are held in JavaScript memory. Reloading the document resets changes. Do not enter personal, financial, confidential or other sensitive information or passwords. The demo does not use browser persistent storage, Anna per-app storage, shared storage, third-party accounts, device agent tools or external endpoints. It does not read, change, migrate or delete existing saved Anna or Android records. Existing saved records are not available in this demo, including if it replaces an earlier app version.
