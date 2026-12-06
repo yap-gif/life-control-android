@@ -1,4 +1,4 @@
-# Listing — v0.2.0 Interactive Demo (local candidate, not submitted)
+# Life Control v0.2.0 — Interactive Demo
 
 Name: Life Control
 
@@ -16,5 +16,7 @@ Important limitations: this edition is a demo, not a persistent personal workspa
 
 If installed as an update, this demo does not make existing saved records available. The underlying platform may process ordinary app installation and usage metadata under its own terms.
 
-## Media and links
-Preserve existing logo only after review. Homepage, privacy policy, cover and screenshots require verified public URLs for this exact candidate; do not reuse v0.1.2 URLs. Support: https://github.com/yap-gif/life-control-android/issues (not verified). Do not save platform Listing until separately approved.
+## Support and privacy
+
+- [Privacy notice for this edition](PRIVACY.md)
+- [App feedback and support](https://github.com/yap-gif/life-control-android/issues). Do not post private records in public support issues.
